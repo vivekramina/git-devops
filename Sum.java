@@ -5,7 +5,7 @@ public class Sum {
         try (Scanner sc = new Scanner(System.in);) {
             int a = sc.nextInt();
             int b = sc.nextInt();
-            System.out.println("The Multiply is "+ (a * b));
+            System.out.println("The Divide is "+ (a / b));
         }
     }
 }
